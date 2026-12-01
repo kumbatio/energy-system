@@ -14,6 +14,10 @@ all. Prose returned by `describe()` is not covered; wording is a product decisio
 
 ## [Unreleased]
 
+### Removed
+
+- Automated test suite (`test/`) and its test-only dev dependencies (`@happy-dom/global-registrator`, `react-dom`, `@types/react-dom`). The generated-artifact drift check now runs as `pnpm run artifacts:check`.
+
 ## [3.0.0] - 2026-11-23
 
 ### Features

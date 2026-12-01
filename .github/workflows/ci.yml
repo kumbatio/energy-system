@@ -13,7 +13,7 @@ jobs:
     strategy:
       matrix:
         # 24.21.0 is what the package is developed on; 22 is the engines floor
-        # consumers are promised, and the suite runs on it unchanged.
+        # consumers are promised.
         node: ['22', '24.21.0']
     steps:
       - uses: actions/checkout@v7

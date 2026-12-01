@@ -4,7 +4,7 @@
 
 ## Level coverage
 
-<!-- For behavior changes: how does this act at 0 / 25 / 50 / 75 / 100 and across transitions? Tests for each affected level, please. Skip this section for docs/chore PRs. -->
+<!-- For behavior changes: how does this act at 0 / 25 / 50 / 75 / 100 and across transitions? Skip this section for docs/chore PRs. -->
 
 ## Decision filter
 

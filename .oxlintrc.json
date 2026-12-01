@@ -219,15 +219,6 @@
       }
     },
     {
-      // Test files
-      "files": ["**/*.{test,spec}.{js,ts}", "**/__tests__/**", "**/test/**", "**/tests/**"],
-      "rules": {
-        "typescript/no-explicit-any": "off",
-        "no-unused-vars": "off",
-        "promise/always-return": "off"
-      }
-    },
-    {
       // Type declaration files
       "files": ["**/*.d.ts", "**/types/**/*.ts"],
       "rules": {

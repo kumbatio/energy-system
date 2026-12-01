@@ -151,7 +151,7 @@
     },
 
     "strategies": {
-      "description": "Every built-in strategy's resolved config at every level. Config shapes differ per strategy; their field-level meaning is fixed by SPEC.md and re-asserted by replaying each table through the public API in test/conformance.test.ts.",
+      "description": "Every built-in strategy's resolved config at every level. Config shapes differ per strategy; their field-level meaning is fixed by SPEC.md.",
       "type": "object",
       "additionalProperties": false,
       "required": [

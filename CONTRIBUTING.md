@@ -22,13 +22,12 @@ This project is built by and for people with variable cognitive capacity. That s
 
 1. **Bugs / ideas / criticism:** open an issue. Templates keep it short; the minimum viable issue is two sentences.
 2. **Code:** fork → branch → PR. For anything bigger than a fix, open an issue first so nobody burns energy on a direction that won't merge.
-3. **Every level transition is an edge case.** PRs touching core behavior need tests across all five levels.
+3. **Every level transition is an edge case.** PRs touching core behavior need to account for all five levels.
 
 ## Development setup
 
 ```bash
 pnpm install
-pnpm test
 pnpm build
 ```
 

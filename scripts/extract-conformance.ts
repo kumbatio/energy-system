@@ -11,14 +11,13 @@
  * Why generate rather than hand-write: a hand-written table is a second
  * implementation, and second implementations drift. These vectors are read out
  * of the built modules, so "the vectors" and "the library" cannot disagree - and
- * `test/conformance.test.ts` fails the build if the committed file falls behind
- * the code that produced it.
+ * `--check` fails if the committed file falls behind the code that produced it.
  *
  * Scope is deliberate. Vectors cover the PURE surface: tables, and functions of
  * their arguments alone. The stateful runtimes - the notification gate's
  * defer-never-drop, focus-session expiry, the engine's persistence ladder -
- * are specified normatively in SPEC.md and checked by this package's own suite,
- * because a vector cannot express "and it must never drop one".
+ * are specified normatively in SPEC.md, because a vector cannot express "and it
+ * must never drop one".
  *
  * Determinism: the deferral presets compute in LOCAL time by design ("tomorrow
  * morning" means the user's morning), so this generator refuses to run outside

@@ -418,9 +418,7 @@ An implementation conforms if:
 5. It meets §10 for whichever surfaces it renders.
 
 The vectors are the mechanical part. Load `conformance.json`, replay each
-section against your implementation, and compare. The reference implementation
-does exactly this in `test/conformance.test.ts`, which is a reasonable model for
-a port's own suite.
+section against your implementation, and compare.
 
 Vector sections: `levels`, `cycle`, `strategies`, `presence`,
 `decisions.notification`, `decisions.demand`, `deferral`, `reconciliation`,

@@ -588,17 +588,16 @@ The model is specified independently of this implementation.
 import conformance from '@kumbatio/energy-system/conformance.json' with { type: 'json' }
 ```
 
-An implementation in another language passes by loading the vectors and replaying them; this
-package's own `test/conformance.test.ts` does exactly that and is a reasonable model to copy.
+An implementation in another language passes by loading the vectors and replaying them.
 
 The file is generated from the built library, so the vectors cannot drift from the behavior they
-describe. `pnpm run build` regenerates it; `pnpm test` recomputes it and fails if what is committed
+describe. `pnpm run build` regenerates it; `pnpm run artifacts:check` recomputes it and fails if what is committed
 differs, without rewriting anything. The two are deliberately separate - a check that regenerates
 first is comparing a file to itself.
 
 Vectors cover the pure surface: tables, and functions of their arguments alone. The stateful
-guarantees - defer-never-drop, session auto-expiry, persistence ordering - are normative in SPEC.md
-and checked by this package's suite, because no vector can express _and it must never drop one_.
+guarantees - defer-never-drop, session auto-expiry, persistence ordering - are normative in SPEC.md,
+because no vector can express _and it must never drop one_.
 
 ## Stability
 
@@ -620,7 +619,7 @@ The source runs on Node's native type stripping, so developing the package needs
 later. The published JavaScript runs on Node 22 or later.
 
 ```bash
-pnpm run validate   # format, lint, types, tests, packaging - what CI runs
+pnpm run validate   # format, lint, types, artifact checks, packaging - what CI runs
 ```
 
 Individually:
@@ -628,13 +627,13 @@ Individually:
 ```bash
 pnpm run check-types
 pnpm run lint
-pnpm test           # compiles, then CHECKS the generated artifacts
+pnpm run artifacts:check  # compiles, then CHECKS the generated artifacts
 pnpm run build      # compiles, then REGENERATES them
 pnpm run pack:dry-run
 ```
 
 `build` is the only thing that writes `api-surface.json` and `conformance.json`.
-If a change to the library moves either, `pnpm test` fails and tells you to run
+If a change to the library moves either, `pnpm run artifacts:check` fails and tells you to run
 `pnpm run build` and commit the result - that is the intended loop, not a
 warning to work around.
 

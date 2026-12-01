@@ -4,8 +4,8 @@
  * committed file already matches what this run produced.
  *
  * The two modes exist because collapsing them makes the drift guard
- * meaningless. `pnpm test` used to run `build` first, so the generator had
- * already rewritten the artifact before the test read it - the comparison was
+ * meaningless. Validation used to run `build` first, so the generator had
+ * already rewritten the artifact before the check read it - the comparison was
  * a file against itself and could not fail, whatever was committed. Generation
  * now belongs to `pnpm run build` alone; every validation path checks.
  */
