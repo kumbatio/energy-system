@@ -101,9 +101,9 @@
     "@entro314labs/release-kit": "^3.0.0",
     "@types/node": "^26.6.6",
     "@types/react": "^19.3.0",
-    "ajv": "8.20.0",
-    "oxfmt": "0.80.0",
-    "oxlint": "1.95.0",
+    "ajv": "8.21.0",
+    "oxfmt": "0.84.0",
+    "oxlint": "1.99.0",
     "oxlint-tsgolint": "^7.0.2008",
     "react": "^19.3.1",
     "typescript": "next"
